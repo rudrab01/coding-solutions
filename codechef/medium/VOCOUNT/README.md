@@ -78,7 +78,7 @@ Every letter is a vowel, so the answer is  **$5$**.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:12:30.309Z  
+**Submitted:** 2026-12-14T15:13:08.048Z  
 
 ```c_cpp
 #include <stdio.h>
