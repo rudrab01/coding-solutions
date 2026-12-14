@@ -65,50 +65,21 @@ YES
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:50:09.584Z  
+**Submitted:** 2026-12-14T15:30:17.358Z  
 
 ```c_cpp
 #include <stdio.h>
 
 int main() {
-    int t, n, a[105];
-    scanf("%d", & t);
-    while (t--) {
-        scanf("%d", & n);
-        for (int i = 0; i < n; i++) {
-            scanf("%d", & a[i]);
-        }
-        int flag = 0;
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-                if (a[i] == a[j]) {
-                    flag = 1;
-                    break;
-                }
-            }
-            if (flag = 1) {
-                break;
-            }
+	int t,n,a[105];
+	scanf("%d", &t);
+	while(t--){
+	    
+	}
 
-        }
-        int flag_1 = 0;
-        for (int i = 0; i < n; i++) {
-            if (a[i] == n) {
-                flag = 1;
-                break;
-            }
-        }
-        if (flag = 0) {
-            printf("YES\n");
-        }
-        if (flag = 0 && flag_1 == 0) {
-            printf("YES\n");
-        }
-        if (flag == 1 && flag_1 == 1) {
-            printf("NO\n");
-        }
-    }
 }
+
+
 ```
 
 ---
