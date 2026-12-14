@@ -77,20 +77,14 @@ Chef gives the box of $9$ to one child and the boxes of $4$ and $5$ to the other
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:18:37.654Z  
+**Submitted:** 2026-12-14T15:01:26.628Z  
 
 ```c_cpp
 #include <stdio.h>
 
 int main() {
-    int a,b,c;
-    scanf("%d %d %d", &a, &b, &c);
-    if((a+b)==c || a==(b+c) || b==(a+c)){
-        printf("YES");
-    }
-    else{
-        printf("NO");
-    }
+	// your code goes here
+
 }
 
 
