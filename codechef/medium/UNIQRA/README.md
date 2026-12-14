@@ -65,17 +65,13 @@ YES
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:27:11.353Z  
+**Submitted:** 2026-12-14T15:24:27.348Z  
 
 ```c_cpp
 #include <stdio.h>
 
 int main() {
-	int t,n,a[105];
-	scanf("%d", &t);
-	while(t--){
-	    
-	}
+	// your code goes here
 
 }
 
