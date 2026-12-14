@@ -78,26 +78,24 @@ Every letter is a vowel, so the answer is  **$5$**.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:13:08.048Z  
+**Submitted:** 2026-12-14T15:58:43.860Z  
 
 ```c_cpp
 #include <stdio.h>
 
 int main() {
-	int N,vowel_count=0;
-	char S[1005];
-	scanf("%d",&N);
-	for (int i=0;i<N;i++){
-	    scanf("%c", &S[i]);
-	    if(S[i]=='a' || S[i]=='e' || S[i]=='i' || S[i]=='o'||S[i]=='u'){
-	        vowel_count++;
-	    }
-	}
-	printf("%d", vowel_count);
+    int N, vowel_count = 0;
+    char S[1005];
+    scanf("%d", & N);
+    for (int i = 0; i < N; i++) {
+        scanf("%c", &S[i]);
+        if (S[i] == 'a' || S[i] == 'e' || S[i] == 'i' || S[i] == 'o' || S[i] == 'u') {
+            vowel_count++;
+        }
+    }
+    printf("%d", vowel_count);
 
 }
-
-
 ```
 
 ---
