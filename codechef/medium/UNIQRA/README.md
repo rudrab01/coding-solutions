@@ -65,7 +65,7 @@ YES
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:56:57.850Z  
+**Submitted:** 2026-12-14T15:56:02.455Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -107,11 +107,11 @@ int main() {
         if (flag == 1 && flag_1 == 1) {
             printf("NO\n");
         }
-        if (flag == 1 && flag_1 == 0) {
+        if(flag==1&&flag_1=0){
             printf("YES\n");
         }
-        if (flag = 0 && flag_1 == 1) {
-            printf("YES\n");
+        if(flag=0&&flag_1==1){
+            printf("YES\n";)
         }
     }
 }
