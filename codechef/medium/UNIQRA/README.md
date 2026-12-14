@@ -65,13 +65,14 @@ YES
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:20:05.352Z  
+**Submitted:** 2026-12-14T15:26:33.352Z  
 
 ```c_cpp
 #include <stdio.h>
 
 int main() {
-	// your code goes here
+	int t,n,a[105];
+	
 
 }
 
