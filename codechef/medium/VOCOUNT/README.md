@@ -78,13 +78,13 @@ Every letter is a vowel, so the answer is  **$5$**.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:12:16.054Z  
+**Submitted:** 2026-12-14T15:12:30.309Z  
 
 ```c_cpp
 #include <stdio.h>
 
 int main() {
-	int N,vowel_count;
+	int N,vowel_count=0;
 	char S[1005];
 	scanf("%d",&N);
 	for (int i=0;i<N;i++){
