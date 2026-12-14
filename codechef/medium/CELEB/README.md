@@ -101,7 +101,7 @@ The diagonal entries are $1$ but are  **ignored**. Persons $0$ and $1$ both know
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:02:55.965Z  
+**Submitted:** 2026-12-14T16:03:13.951Z  
 
 ```c_cpp
 #include <stdio.h>
