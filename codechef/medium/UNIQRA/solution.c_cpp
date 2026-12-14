@@ -1,7 +1,8 @@
 #include <stdio.h>
 
 int main() {
-	// your code goes here
+	int t,n,a[105];
+	
 
 }
 
